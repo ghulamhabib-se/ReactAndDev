@@ -21,16 +21,16 @@ function TaskDisplay() {
                 {Object.entries(task).map(([key, value]) => (
                     <li
                         key={key}
-                        className="flex items-center justify-between rounded border border-gray-300 bg-gray-50 px-4 py-2"
+                        className="flex items-center text-2xl text-blue-700 font-bold justify-between rounded border border-gray-300 bg-gray-50 px-4 py-2"
                     >
                         <span>
                             {typeof value === "object" ? JSON.stringify(value) : value}
                         </span>
                         <button
                             onClick={() => DecrementCount(key)}
-                            className="w-36 rounded-2xl border-2 bg-blue-600 p-2 text-white hover:bg-blue-700"
+                            className="w-36 rounded-2xl  border-2 bg-blue-600 px-4 text-center py-2 text-white hover:bg-blue-700"
                         >
-                            IsCompleted
+                            Completed
                         </button>
                     </li>
                 ))}
